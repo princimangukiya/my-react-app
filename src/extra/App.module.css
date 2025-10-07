@@ -1,0 +1,14 @@
+.card {
+  padding: 2em;
+}
+.card-bg-color {
+  background-color: rgb(187, 187, 153);
+}
+
+:global(.header) {
+  /* composes: card; */
+  background-color: rgb(187, 187, 153);
+
+  display: flex;
+  justify-content: start;
+}
